@@ -1,0 +1,4 @@
+sample_id,timestamp,sensor,value,threshold,status
+SYN-0005,2026-01-01T07:00:00Z,current,20,50,open
+SYN-0006,2026-01-01T08:00:00Z,current,25,50,open
+SYN-0007,2026-01-01T11:00:00Z,current,30,50,open

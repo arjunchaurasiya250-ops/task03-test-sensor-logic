@@ -1,0 +1,2 @@
+sample_id,timestamp,sensor,value,threshold,status,state,errors
+SYN-0004,2026-01-01T08:00:00Z,temperature,-5,60,open,INVALID,value out of range 0-100

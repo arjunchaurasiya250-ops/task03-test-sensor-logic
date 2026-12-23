@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (practice-data.csv),"24 rows: 11 NORMAL, 13 ALERT, 0 INVALID, 0 gaps","24 rows: 11 NORMAL, 13 ALERT, 0 INVALID, Gaps: 0",PASS,"evidence/T01.txt, evidence/T01.png"
+T02,Missing value (empty field),SYN-0001 INVALID: missing value,SYN-0001 INVALID: missing value,PASS,"evidence/T02.txt, evidence/T02.png"
+T03,Empty file (header only),ERROR: No data rows in input,ERROR: No data rows in input,PASS,"evidence/T03.txt, evidence/T03.png"
+T04,Out-of-range high (value 150),SYN-0003 INVALID: value out of range 0-100,SYN-0003 INVALID: value out of range 0-100,PASS,"evidence/T04.txt, evidence/T04.png"
+T05,Out-of-range low (value -5),SYN-0004 INVALID: value out of range 0-100,SYN-0004 INVALID: value out of range 0-100,PASS,"evidence/T05.txt, evidence/T05.png"
+T06,Missing samples (time gap),GAP: 2 samples missing between SYN-0006 and SYN-0007,GAP: 2 sample(s) missing between SYN-0006 and SYN-0007,PASS,"evidence/T06.txt, evidence/T06.png"
